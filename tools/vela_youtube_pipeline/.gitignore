@@ -1,0 +1,10 @@
+outputs/
+__pycache__/
+*.pyc
+*.log
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.flac
+*.m4a
