@@ -167,7 +167,7 @@ def transcribeCommand(args: argparse.Namespace) -> int:
         raise FileNotFoundError(f"FFmpeg not found: {Ffmpeg}")
     if not AsrPython.is_file() or not Transcriber.is_file():
         raise FileNotFoundError("Local Faster-Whisper environment or transcriber is missing")
-    if args.chunkSeconds > 0 and not (Root / "tools" / "transcribe_chunked.py").is_file():
+    if args.chunkSeconds > 0 and not (Root / "transcribe_chunked.py").is_file():
         raise FileNotFoundError("Chunked transcriber is missing")
 
     metadata = probeYouTube(args.url)

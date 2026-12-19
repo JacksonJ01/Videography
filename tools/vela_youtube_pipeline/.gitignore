@@ -1,4 +1,9 @@
 outputs/
+.venv/
+.env
+*.cookies.txt
+*.part
+*.tmp
 __pycache__/
 *.pyc
 *.log
