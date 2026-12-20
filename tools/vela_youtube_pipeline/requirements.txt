@@ -1,2 +1,3 @@
 yt-dlp
 faster-whisper
+av==18.1.1
